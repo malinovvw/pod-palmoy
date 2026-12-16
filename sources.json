@@ -1,0 +1,28 @@
+{
+  "verified": "2026-12-16",
+  "source": "https://yandex.ru/maps/org/pod_palmoy/138777218242/",
+  "name": "Под пальмой",
+  "address": "Москва, Коммунарка, ул. Липовый Парк, 5, корп. 1",
+  "phone": "+7 (985) 368-03-20",
+  "hours": "Пн–Пт 10:00–19:00; Сб–Вс 12:00–19:00",
+  "confirmedFeatures": [
+    "Wi-Fi",
+    "Можно с животными"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/17786812/2a0000019d10d7e9732cfbff499f08af0e29/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/19689422/2a0000019da1a944016e6fc1ff89d7f39f50/XXL_height"
+    },
+    {
+      "file": "photo-3.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/19582126/2a0000019d665064991b1a6358d083ff9c36/XXL_height"
+    }
+  ],
+  "logo": "https://avatars.mds.yandex.net/get-altay/17692458/2a0000019e3d91335b9d1ff3923213a71aca/S",
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
